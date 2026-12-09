@@ -1,0 +1,21 @@
+{
+  "seed": 42,
+  "n_weeks": 208,
+  "channel": "tiktok_spend",
+  "parameters": {
+    "adstock_alpha": 0.4,
+    "hill_K": 17058.49,
+    "hill_S": 2.0,
+    "beta_tiktok": 140000.0
+  },
+  "summary_metrics": {
+    "total_tiktok_spend": 2216068.47,
+    "total_tiktok_incremental_revenue": 14377545.87,
+    "true_roas": 6.4879
+  },
+  "transformations": {
+    "geometric_adstock": "y[t] = x[t] + alpha * y[t-1]",
+    "hill_saturation": "y^S / (y^S + K^S)",
+    "incremental_sales": "beta_tiktok * hill_saturation(geometric_adstock(tiktok_spend, alpha), K, S)"
+  }
+}
