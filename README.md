@@ -2,6 +2,8 @@
 
 Modelo de **Marketing Mix Modeling (MMM)** bayesiano para retail / e-commerce omnicanal (4 años de historial semanal), orientado a descomponer las ventas en **baseline orgánico** y **contribución incremental por canal**, estimar ROAS/mROAS y optimizar la redistribución del presupuesto trimestral.
 
+🚀 **Simulador en vivo (Streamlit):** https://mmm-hybrid-pymc-alexandergpm.streamlit.app/
+
 ## Estructura del Proyecto
 
 - `src/build_synthetic_data.py`: Limpia `data/robyn/dt_simulated_weekly.csv`, genera el canal sintético `tiktok_spend` con **Geometric Adstock** y **Hill Saturation**, y exporta `data/hybrid/mmm_dataset.csv` + `data/hybrid/ground_truth.json`.
